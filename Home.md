@@ -8,7 +8,7 @@ I welcome contributors; please [contact me](https://trellox.io/contact).
 
 There are lots of Trello extensions designed to add specific functionality. Meanwhile, Trello hasn't added significant functionality in years; has instead chosen to keep Trello's functionality as-is.
 
-As UX techniques become more sophisticated and mature, Trello is starting to look old. So **Trello with focus** means:
+As UX techniques become more sophisticated and mature, Trello is starting to look old. So **"Trello with focus"** means:
 
 1. Extend Trello with flexible, useful functions that the most people will use;
 2. Reduce clutter and _increase_ focus using behavioural science (/UX) techniques; and
