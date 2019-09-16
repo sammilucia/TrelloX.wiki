@@ -25,7 +25,7 @@ We work with the following structure:
 
 ### Roadmap
 
-The Roadmap is stored in (Issues)[https://github.com/sammilucia/TrelloX/issues], simply with version numbers against the issue.
+The Roadmap is stored in [Issues](https://github.com/sammilucia/TrelloX/issues), simply with version numbers against the issue.
 
 ### Licensing
 
